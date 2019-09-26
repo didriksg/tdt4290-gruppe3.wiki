@@ -1,7 +1,7 @@
 Welcome to the tdt4290-gruppe3 wiki!
 
 # Mongodb
-* Tutorial to download mongoDB (this can be quite difficult without the tutorial): https://www.youtube.com/watch?v=MIByvzueqHQ
+* Tutorial on how to download mongoDB (this can be quite difficult without the tutorial): https://www.youtube.com/watch?v=MIByvzueqHQ
 
 To setup the db under development: 
 * mongod in one terminal and,
