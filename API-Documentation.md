@@ -3,10 +3,7 @@ The API provides the model and controller part of the MVC architecture. The API'
 
 
 ## Routes
-The different routes are defined and documented on this wiki page.
-
-## Controllers
-The logic of the controllers are defined on this wiki page.
+The different routes are defined and documented in [this wiki page](API-Routes)
 
 ## Models
-The different models fields of the models are documented and explained on this wik
+The different models fields of the models are documented and explained in [this wiki page](API-Models)
