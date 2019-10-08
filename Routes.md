@@ -1,4 +1,4 @@
-# Routes
+# Routes  
 There exist multiple routes that can be invoked in the API. Most of them are considered to be `private`. By `private`, we mean that you need to be logged in, a.k.a. have a valid web token attached to your session to be accessible. All routes are defined as:
 
 | Method        | Route              | Type    | Description                                       | 
@@ -42,7 +42,7 @@ There exist multiple routes that can be invoked in the API. Most of them are con
 | POST          | api/auth/user      | Private |Get the user data of the currently logged in user  |  
 
 ### Expected fields
-- N/A
+N/A
 ### Returns
 ```json
 {
@@ -104,7 +104,7 @@ There exist multiple routes that can be invoked in the API. Most of them are con
 | PUT          | api/case/update/:id       | Private | Update a case based on its MongoDB ObjectId.  Only the fields provided will be updated. All fields can be updated. |  
 
 ### Expected fields (All are **optional**)
-- Check the Case model (link here)
+Check the Case model (link here)
 
 ### Returns
 ```json
@@ -121,8 +121,9 @@ There exist multiple routes that can be invoked in the API. Most of them are con
 ### Expected fields
 N/A
 
-### Returns  
+### Returns
 Check the Case model (link here)
+
 ---
 
 | Method        | Route              | Type    | Description                                       | 
@@ -132,9 +133,11 @@ Check the Case model (link here)
 ### Expected fields
 ID is provided in the params.
 
-### Returns  
+### Returns
 Check the Case model (link here)
+
 ---
+
 | Method        | Route              | Type    | Description                                       | 
 |---------------|--------------------|---------|---------------------------------------------------|
 | GET          | api/case/gericaid/:id       | Private | Get all cases with given gericaID |  
@@ -142,5 +145,5 @@ Check the Case model (link here)
 ### Expected fields
 GericaID is provided in the params
 
-### Returns  
+### Returns
 Array of `Case` in JSON format. Check the Case model (link here)
