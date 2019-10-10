@@ -23,16 +23,16 @@ A case model describes the content of a case. Some of these fields are optional,
 - lastChanged: Date describing then a case last was updated. 
 
 
-## Case state
+### Case state
 The `state` is meant to describe if a case is considered to be **Available**, **Active** or **Finished**. The `state` field is described as an int mapping to the described states.
 
-### 0: Available
+#### 0: Available
 A case is available to be chosen. This is the default state for a new case, and every new case will be considered available until a user sets themselves as active in this case.
 
-### 1: Active
+#### 1: Active
 Once a user assigns themselves to a case, the case is considered as **active**. Only one user can be assigned to a case at the same time, and no other users should be able to assign themselves to an active case. A user can remove themselves as assigned on a case. The case will then be considered as **available** again. A user is also able to set the case as **Finished**
 
-### 2: Finished
+#### 2: Finished
 A case is considered finished when a user has completed the case. A case can only go to this state from the **active** state, as finishing an unstarted case doesn't make sense.
 
 ### State diagram for cases
