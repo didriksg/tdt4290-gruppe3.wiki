@@ -9,7 +9,7 @@ A user model describes a user that can use the system. It consists of:
 # Case
 A case model describes the content of a case. Some of these fields are optional, and not required when they are created. It consists of:
 
-- gericaNumber (**required**): GericaID referring to a user in Gerica.
+- ID (**required**): ID referring to a case.
 - priority (**required**): Priority assigned to a case. Will be used when sorting the cases.
 - isChildrenCase (**required**): Describe if this is a children case. If false, a case is considered an adult case.
 - startupDate (**required**): Expected start-up date. Only the week/month is shown in the frontend, but a date object is chosen so sorting on a date makes sense for multiple years.
@@ -30,7 +30,7 @@ The `state` is meant to describe if a case is considered to be **Available**, **
 A case is available to be chosen. This is the default state for a new case, and every new case will be considered available until a user sets themselves as active in this case.
 
 ### 1: Active
-Once a user assign themselves to a case, the case is considered as **active**. Only one user can be assigned to a case at the same time, and no other users should be able to assign themselves to an active case. A user can remove themselves as assigned on a case. The case will then be considered as **available** again. A user is also able to set the case as **Finished**
+Once a user assigns themselves to a case, the case is considered as **active**. Only one user can be assigned to a case at the same time, and no other users should be able to assign themselves to an active case. A user can remove themselves as assigned on a case. The case will then be considered as **available** again. A user is also able to set the case as **Finished**
 
 ### 2: Finished
 A case is considered finished when a user has completed the case. A case can only go to this state from the **active** state, as finishing an unstarted case doesn't make sense.
