@@ -40,3 +40,6 @@ A case is considered finished when a user has completed the case. A case can onl
 
 ## Important
 A case that marked as important will be sorted first in the queue for the cases in the same priority.
+
+## Referred from
+This field cannot be in clear text and need to be referred to as codes that the users of the system know, and will not be documented here.
