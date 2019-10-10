@@ -104,7 +104,7 @@ N/A
 | PUT          | api/case/update/:id       | Private | Update a case based on its MongoDB ObjectId.  Only the fields provided will be updated. All fields can be updated. |  
 
 ### Expected fields (All are **optional**)
-Check the Case model (link here)
+Check the [Case model](API Models/#Case)
 
 ### Returns
 ```json
@@ -122,7 +122,7 @@ Check the Case model (link here)
 N/A
 
 ### Returns
-Check the Case model (link here)
+Check the [Case model](API Models/#Case)
 
 ---
 
@@ -134,7 +134,7 @@ Check the Case model (link here)
 ID is provided in the params.
 
 ### Returns
-Check the Case model (link here)
+Check the [Case model](API Models/#Case)
 
 ---
 
@@ -146,4 +146,4 @@ Check the Case model (link here)
 GericaID is provided in the params
 
 ### Returns
-Array of `Case` in JSON format. Check the Case model (link here)
+Array of `Case` in JSON format. Check the [Case model](API Models/#Case)
