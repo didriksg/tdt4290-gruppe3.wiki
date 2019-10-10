@@ -35,5 +35,8 @@ Once a user assigns themselves to a case, the case is considered as **active**. 
 ### 2: Finished
 A case is considered finished when a user has completed the case. A case can only go to this state from the **active** state, as finishing an unstarted case doesn't make sense.
 
-## State diagram for cases
+### State diagram for cases
 ![state diagram for cases](https://i.imgur.com/vKstkBC.png)
+
+## Important
+A case that marked as important will be sorted first in the queue for the cases in the same priority.
