@@ -80,7 +80,7 @@ N/A
 | POST          | api/case/add       | Private |Creates a new case and saves it to the database.  |  
 
 ### Expected fields (All are **required**)
-- gericaNumber (String)
+- idNumber (String)
 - priority (Number)
 - isChildrenCase (Boolean)
 - startupDate (Date)
@@ -140,10 +140,41 @@ Check the [Case model](API-Models#case)
 
 | Method        | Route              | Type    | Description                                       | 
 |---------------|--------------------|---------|---------------------------------------------------|
-| GET          | api/case/gericaid/:id       | Private | Get all cases with given gericaID |  
+| GET          | api/case/idNumber/:id       | Private | Get all cases with given ID number|  
 
 ### Expected fields
-GericaID is provided in the params
+An ID number is provided in the params
 
 ### Returns
 Array of `Case` in JSON format. Check the [Case model](API-Models#case)
+
+---
+
+| Method        | Route              | Type    | Description                                       | 
+|---------------|--------------------|---------|---------------------------------------------------|
+| PUT          | api/case/updateCaseState/:id       | Private | Update only the state of a case|  
+
+This route is used to assign and remove users from a case.
+
+### Expected fields
+- An ID number
+- The new state (0 or 1)
+- MongoDB ObjectID of the person the case should be assigned to.
+
+### Returns
+Nothing
+
+---
+
+| Method        | Route              | Type    | Description                                       | 
+|---------------|--------------------|---------|---------------------------------------------------|
+| POST          | api/case/waitingTime       | Private | Calculate the estimated waiting time for a case.|  
+
+### Expected fields
+- A priority.
+- A district.
+- If the case is a children type of case, or regular.
+- The date the case is registered.
+
+### Returns
+The estimated waiting time and deviation for the given case.
