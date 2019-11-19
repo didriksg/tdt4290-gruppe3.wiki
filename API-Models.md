@@ -19,6 +19,7 @@ A case model describes the content of a case. Some of these fields are optional,
 - district (**required**): The district of where the user referred to is located.
 - important (**required**): Specify whether or not a case is considered important or not. Check the documentation of the field further down on the page.
 - state: (**required**, but it's assigned when a case is created, so no need to worry about it): Number describing the state of the case. When a case is created, it is initialized to be `0` see the **Case states** for more info about different states.
+- createdBy: The MongoDB ObjectID of the user that created the case.
 - userResponsible: The MongoDB ObjectID of the user responsible for the case. 
 - lastChanged: Date describing then a case last was updated. 
 
@@ -32,8 +33,8 @@ A case is available to be chosen. This is the default state for a new case, and 
 #### 1: Active
 Once a user assigns themselves to a case, the case is considered as **active**. Only one user can be assigned to a case at the same time, and no other users should be able to assign themselves to an active case. A user can remove themselves as assigned on a case. The case will then be considered as **available** again. A user is also able to set the case as **Finished**
 
-#### 2: Finished
-A case is considered finished when a user has completed the case. A case can only go to this state from the **active** state, as finishing an unstarted case doesn't make sense.
+#### 2: Finished (**DEPRECATED**)
+~~A case is considered finished when a user has completed the case. A case can only go to this state from the **active** state, as finishing an unstarted case doesn't make sense.~~
 
 ### State diagram for cases
 ![state diagram for cases](https://i.imgur.com/vKstkBC.png)
