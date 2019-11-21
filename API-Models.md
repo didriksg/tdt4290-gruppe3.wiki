@@ -25,7 +25,7 @@ A case model describes the content of a case. Some of these fields are optional,
 
 
 ### Case state
-The `state` is meant to describe if a case is considered to be **Available**, **Active** or ~~**Finished**~~. The `state` field is described as an int mapping to the described states.
+The `state` is meant to describe if a case is considered to be **Available**, **Active** or ~~Finished~~. The `state` field is described as an int mapping to the described states.
 
 #### 0: Available
 A case is available to be chosen. This is the default state for a new case, and every new case will be considered available until a user sets themselves as active in this case.
