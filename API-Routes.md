@@ -20,7 +20,7 @@ There exist multiple routes that can be invoked in the API. Most of them are con
 # Authorization
 | Method        | Route              | Type    | Description                                       | 
 |---------------|--------------------|---------|---------------------------------------------------|
-| POST          | api/auth/user      | Public  |Logs in a user by providing them with a valid JWT  |  
+| POST          | api/auth/login      | Public  |Logs in a user by providing them with a valid JWT  |  
 
 ### Expected fields
 - email
